@@ -59,6 +59,10 @@ react {
  */
 def enableProguardInReleaseBuilds = false
 
+project.ext.react = [
+  enableHermes: true,  // ✅ must be true
+]
+
 /**
  * The preferred build flavor of JavaScriptCore (JSC)
  *
